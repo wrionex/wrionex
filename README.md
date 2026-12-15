@@ -1,43 +1,78 @@
-<p align="center">
-  <img src="./assets/siberian-night.svg" alt="wrionex — Siberian night skyline" width="100%">
-</p>
+<img src="./assets/siberian-night.jpg" alt="Winter night in a Siberian city" width="100%">
 
-<p align="center">
-  <a href="#english">EN</a> · <a href="#русский">RU</a>
-</p>
+# wrionex
+
+Hobby developer from Siberia. I build apps for myself and share them here.
+
+[English](#english) · [Русский](#русский)
 
 ## English
 
-I'm a hobby developer from Siberia. I mostly make apps for myself and share what comes out of it.
+I usually start a project because I can't find an app that works quite the way I want it to. I enjoy working on the interface as much as figuring out how everything works underneath.
 
-### Projects
+### NEXUS
 
-**NEXUS** · Alpha  
-A Windows app that brings games from different launchers into one library. My main project.
+**Games, PC monitoring and personal workspace in one Windows app.**
 
-**BALANCE** · Alpha  
-A personal finance tracker for expenses, budgets and savings goals.
+I wanted a single place for my games instead of switching between launchers. NEXUS has since grown into a desktop workspace with a few other things I use regularly.
 
-### Past projects
+- **GameVault** — a shared game library, covers, favourites, game launching and playtime tracking.
+- **PC monitoring** — hardware usage, temperatures and performance history, where supported.
+- **BrainBox** — notes, tasks and a calendar.
 
-**[JobHunter](https://github.com/wrionex/JobHunter)** · Discontinued  
-A job search aggregator. The idea was to collect vacancies from different services, filter them by salary, profession, experience and schedule, and help prepare applications. I couldn't obtain the required API access from major job platforms, so I stopped development.
+`Windows` · `Local-first` · **Alpha / Main project**
+
+### BALANCE Amber
+
+**Personal finances without spreadsheets.**
+
+BALANCE started as a way to keep track of everyday spending. The idea is to see not just how much money I have, but how much I can actually spend after bills and other plans.
+
+- **Money & budget** — income, expenses, accounts, transfers and spending limits.
+- **Planning** — upcoming bills, purchases, savings goals and work shifts.
+- **History** — spending breakdowns, trends and local backups.
+
+`Web app / PWA` · `Offline support` · **Alpha**
+
+### Previous project
+
+**[JobHunter](https://github.com/wrionex/JobHunter)** — discontinued
+
+The plan was to bring vacancies from several job platforms into one place, filter them by salary, profession, experience and schedule, and simplify preparing applications. I stopped development when I couldn't obtain the required API access.
 
 ---
 
 ## Русский
 
-Я разработчик-любитель из Сибири. В основном делаю приложения для себя и делюсь тем, что получается.
+Я разработчик-любитель из Сибири. Обычно начинаю новый проект, когда не нахожу приложения, которым мне было бы удобно пользоваться. Мне одинаково интересно работать над интерфейсом и разбираться в том, как все устроено внутри.
 
-### Проекты
+### NEXUS
 
-**NEXUS** · Альфа  
-Приложение для Windows, которое собирает игры из разных лаунчеров в одной библиотеке. Мой основной проект.
+**Игры, мониторинг ПК и личное рабочее пространство в одном приложении для Windows.**
 
-**BALANCE** · Альфа  
-Личный финансовый трекер для учета расходов, бюджета и накоплений.
+Изначально хотелось собрать все игры в одной библиотеке, чтобы не переключаться между лаунчерами. Со временем NEXUS вырос в приложение, где есть и другие инструменты, которыми я пользуюсь.
 
-### Прошлые проекты
+- **GameVault** — единая библиотека игр, обложки, избранное, запуск и учет игрового времени.
+- **Мониторинг ПК** — загрузка компонентов, температуры и история показателей при наличии доступных датчиков.
+- **BrainBox** — заметки, задачи и календарь.
 
-**[JobHunter](https://github.com/wrionex/JobHunter)** · Закрыт  
-Агрегатор вакансий. Задумка состояла в том, чтобы собирать предложения с разных сервисов, фильтровать их по зарплате, специальности, опыту и графику, а также помогать с подготовкой откликов. Получить необходимый доступ к API крупных сервисов поиска работы не удалось, поэтому я прекратил разработку.
+`Windows` · `Локальное хранение` · **Альфа / Основной проект**
+
+### BALANCE Amber
+
+**Личные финансы без электронных таблиц.**
+
+BALANCE появился из необходимости контролировать повседневные расходы. Хотелось понимать не только сколько денег осталось, но и сколько можно потратить с учетом предстоящих платежей и планов.
+
+- **Деньги и бюджет** — доходы, расходы, счета, переводы и лимиты.
+- **Планирование** — обязательные платежи, покупки, накопления и рабочие смены.
+- **История** — аналитика расходов, динамика и локальные резервные копии.
+
+`Веб-приложение / PWA` · `Офлайн-режим` · **Альфа**
+
+### Прошлый проект
+
+**[JobHunter](https://github.com/wrionex/JobHunter)** — закрыт
+
+Планировалось собирать вакансии с нескольких площадок, фильтровать их по зарплате, специальности, опыту и графику, а также упрощать подготовку откликов. Разработку пришлось прекратить, поскольку получить необходимый доступ к API сервисов не удалось.
+
