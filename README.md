@@ -38,7 +38,7 @@ BALANCE started as a way to keep track of everyday spending. The idea is to see 
 
 **[JobHunter](https://github.com/wrionex/JobHunter)** — discontinued
 
-The plan was to bring vacancies from several job platforms into one place, filter them by salary, profession, experience and schedule, and simplify preparing applications. I stopped development when I couldn't obtain the required API access.
+A working local job search prototype with vacancy collection, ranking, filters and application drafts. Real listings from Work in Russia and SuperJob were tested. I put development on hold indefinitely because reliable access to additional job platforms remained difficult.
 
 ---
 
@@ -74,5 +74,5 @@ BALANCE появился из необходимости контролиров�
 
 **[JobHunter](https://github.com/wrionex/JobHunter)** — закрыт
 
-Планировалось собирать вакансии с нескольких площадок, фильтровать их по зарплате, специальности, опыту и графику, а также упрощать подготовку откликов. Разработку пришлось прекратить, поскольку получить необходимый доступ к API сервисов не удалось.
+Рабочий локальный прототип для сбора вакансий, оценки предложений, фильтрации и подготовки откликов. Получение реальных вакансий из «Работы России» и SuperJob проверено на практике. Разработку свернул до лучших времен из-за сложностей с доступом к API других площадок.
 
