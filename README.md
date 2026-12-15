@@ -1,46 +1,43 @@
 <p align="center">
-  <img src="./assets/siberian-night.svg" alt="wrionex — a Siberian night, mountains, river and city lights" width="100%">
+  <img src="./assets/siberian-night.svg" alt="wrionex — Siberian night skyline" width="100%">
 </p>
 
 <p align="center">
-  <a href="#english">English</a> · <a href="#русский">Русский</a>
+  <a href="#english">EN</a> · <a href="#русский">RU</a>
 </p>
 
 ## English
 
-Hey! I'm **wrionex**, a hobby developer from Siberia.
+I'm a hobby developer from Siberia. I mostly make apps for myself and share what comes out of it.
 
-I make things I want to use myself. Sometimes it's a small tool, sometimes it's an idea that grows into a bigger project. I enjoy experimenting, figuring things out and sharing the results with others.
+### Projects
 
-### What I'm building
+**NEXUS** · Alpha  
+A Windows app that brings games from different launchers into one library. My main project.
 
-| Project | About | Status |
-| :--- | :--- | :--- |
-| **NEXUS** | A desktop app for bringing games from different launchers into one library. | Main project · Alpha |
-| **BALANCE** | A lightweight personal finance app for everyday expenses, budgets and savings goals. | Side project · Alpha |
+**BALANCE** · Alpha  
+A personal finance tracker for expenses, budgets and savings goals.
 
-Both projects are works in progress. Some source code stays private while I work on it.
+### Past projects
+
+**[JobHunter](https://github.com/wrionex/JobHunter)** · Discontinued  
+A job search aggregator. The idea was to collect vacancies from different services, filter them by salary, profession, experience and schedule, and help prepare applications. I couldn't obtain the required API access from major job platforms, so I stopped development.
 
 ---
 
 ## Русский
 
-Привет! Я **wrionex**, разработчик-любитель из Сибири.
+Я разработчик-любитель из Сибири. В основном делаю приложения для себя и делюсь тем, что получается.
 
-Создаю то, чем хотел бы пользоваться сам. Иногда это небольшой инструмент, а иногда идея перерастает в полноценный проект. Люблю экспериментировать, разбираться в новых вещах и делиться тем, что получается.
+### Проекты
 
-### Над чем работаю
+**NEXUS** · Альфа  
+Приложение для Windows, которое собирает игры из разных лаунчеров в одной библиотеке. Мой основной проект.
 
-| Проект | Описание | Статус |
-| :--- | :--- | :--- |
-| **NEXUS** | Приложение для ПК, которое объединяет игры из разных лаунчеров в одной библиотеке. | Основной проект · Альфа |
-| **BALANCE** | Легкое приложение для учета личных финансов, расходов, бюджета и целей накопления. | Побочный проект · Альфа |
+**BALANCE** · Альфа  
+Личный финансовый трекер для учета расходов, бюджета и накоплений.
 
-Оба проекта пока в разработке. Часть исходного кода остается закрытой.
+### Прошлые проекты
 
----
-
-<p align="center">
-  <sub>Built for myself. Shared with everyone.</sub><br>
-  <sub>Создаю для себя. Делюсь со всеми.</sub>
-</p>
+**[JobHunter](https://github.com/wrionex/JobHunter)** · Закрыт  
+Агрегатор вакансий. Задумка состояла в том, чтобы собирать предложения с разных сервисов, фильтровать их по зарплате, специальности, опыту и графику, а также помогать с подготовкой откликов. Получить необходимый доступ к API крупных сервисов поиска работы не удалось, поэтому я прекратил разработку.
